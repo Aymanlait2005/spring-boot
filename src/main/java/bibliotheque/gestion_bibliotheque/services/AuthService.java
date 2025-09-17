@@ -1,5 +1,9 @@
 package bibliotheque.gestion_bibliotheque.services;
 
-public interface AuthService {
+import bibliotheque.gestion_bibliotheque.requests.UserRequest;
+import bibliotheque.gestion_bibliotheque.responses.UserResponse;
 
+public interface AuthService {
+	UserResponse SignIn(UserRequest user);
+	UserResponse SignUp(UserRequest user);
 }

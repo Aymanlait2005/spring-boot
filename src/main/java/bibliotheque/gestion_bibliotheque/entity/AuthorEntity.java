@@ -18,8 +18,8 @@ public class AuthorEntity {
 	private Long id;
 	private String nom;
 	
-	@OneToMany(mappedBy = "book" ,cascade = CascadeType.ALL)
-	private List<BookEntity> books;
+	@OneToMany(mappedBy = "auteur", cascade = CascadeType.ALL) 
+    private List<BookEntity> books;
 
 	public Long getId() {
 		return id;

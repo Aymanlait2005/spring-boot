@@ -23,7 +23,7 @@ public class UserEntity {
 	private String email;
 	private String password;
 	@Enumerated(EnumType.STRING)
-    private Role role;
+    private Role role = Role.UTILISATEUR;
 	@OneToMany(mappedBy = "user",cascade = CascadeType.ALL)
 	private List<LoanEntity> loans;
 	public Long getId() {
